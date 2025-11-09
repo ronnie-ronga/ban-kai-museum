@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentHub - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">RentHub</h2>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#help">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Search Bar -->
+  <section class="search-section">
+    <input type="text" placeholder="Search property...">
+    <button>Search</button>
+  </section>
+
+  <!-- Property Cards -->
+  <section class="card-section">
+    <div class="card" onclick="viewDetails('property1')">
+      <img src="image/destiny1-1.jpg" alt="Modern Apartment">
+      <h3>Destiny apartments</h3>
+      <p>3 Bedroom | kangaru</p>
+    </div>
+
+    <div class="card" onclick="viewDetails('property2')">
+      <img src="image/paradise1-1.jpg" alt="Luxury Villa">
+      <h3>Paradise</h3>
+      <p>3 Bedroom | kangaru</p>
+    </div>
+
+    <div class="card" onclick="viewDetails('property3')">
+      <img src="image/canopy1-1.jpg" alt="Bedsitter">
+      <h3>Canopy apartments</h3>
+      <p>2 bedroom| Kangaru </p>
+    </div>
+
+    <div class="card" onclick="viewDetails('property4')">
+      <img src="image/nawa1-1.jpg" alt="Condo">
+      <h3>Nawa apartments</h3>
+      <p>3 Bedroom | kangaru</p>
+    </div>
+
+    <div class="card" onclick="viewDetails('property5')">
+      <img src="image/imani1-1.jpg" alt="Beach House">
+      <h3>Imani apartments</h3>
+      <p>1 Bedroom | kangaru</p>
+    </div>
+
+    <div class="card" onclick="viewDetails('property6')">
+      <img src="image/tajiri1-1.jpg" alt="Family Home">
+      <h3>Tajiri</h3>
+      <p>2 Bedroom | kangaru</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="info-section">
+    <h2>About</h2>
+    <p>RentHub helps you find and rent properties easily across Kenya.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="info-section">
+    <h2>Contact</h2>
+    <p>Email: support@renthub.com</p>
+  </section>
+
+  <!-- Help -->
+  <section id="help" class="info-section">
+    <h2>Help</h2>
+    <p>Need help? Reach out to our team for assistance anytime.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 RentHub | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

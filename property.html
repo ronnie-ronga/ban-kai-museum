@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>RentHub</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="text-align: center; margin-top: 50px;">
+    <h1 id="property-title"></h1>
+    <img src="https://via.placeholder.com/600x400" alt="Property Image" style="border-radius:10px;">
+    <p style="width:60%;margin:auto;margin-top:20px;">
+      Beautiful property with all modern amenities. Contact the owner for more details.
+    </p>
+  </section>
+
+  <script>
+    document.getElementById("property-title").textContent = localStorage.getItem("propertyName");
+  </script>
+</body>
+</html>
