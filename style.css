@@ -8,7 +8,7 @@ body {
 
 /* Navbar */
 .navbar {
-  background-color: #004aad;
+  background-color: #f8e808ff;
   color: white;
   display: flex;
   justify-content: space-between;
@@ -52,7 +52,7 @@ body {
 
 .search-section button {
   padding: 10px 15px;
-  background-color: #004aad;
+  background-color: #ddec07;
   color: white;
   border: none;
   border-radius: 5px;
@@ -60,7 +60,7 @@ body {
 }
 
 .search-section button:hover {
-  background-color: #003b8a;
+  background-color: #eafa09;
 }
 
 /* Cards section */
@@ -94,7 +94,7 @@ body {
 
 .card h3 {
   margin: 10px 0 5px;
-  color: #004aad;
+  color: #f0ec07;
 }
 
 .card p {
@@ -117,7 +117,7 @@ body {
 footer {
   text-align: center;
   padding: 20px;
-  background-color: #004aad;
+  background-color: #a1ad00;
   color: white;
   margin-top: 40px;
 }
