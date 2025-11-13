@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentHub - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">RentHub</a>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <div class="search-section">
+    <input type="text" placeholder="Search property...">
+    <button>Search</button>
+  </div>
+
+  <div class="card-section">
+    <div class="card" onclick="alert('Majengo Apartments')">
+      <img src="image/apartment1.jpg" alt="Majengo Apartments">
+      <h3>Majengo Apartments</h3>
+      <p>3 Bedroom | Majengo</p>
+    </div>
+    <div class="card" onclick="alert('Kimathi Apartments')">
+      <img src="image/bethsaida1.jpg" alt="Kimathi Apartments">
+      <h3>Kimathi Apartments</h3>
+      <p>3 Bedroom | Koimugo</p>
+    </div>
+    <div class="card" onclick="alert('Njuri Nchege')">
+      <img src="image/Bluevalley1.jpg" alt="Njuri Nchege Apartments">
+      <h3>Njuri Nchege Apartments</h3>
+      <p>2 Bedroom | Kangaru</p>
+    </div>
+    <div class="card" onclick="alert('Embu Green')">
+      <img src="image/caritas1-1.jpg" alt="Embu Green Apartments">
+      <h3>Embu Green Apartments</h3>
+      <p>3 Bedroom | Kayole</p>
+    </div>
+  </div>
+
+  <section id="about" class="content-section">
+    <h2>About RentHub</h2>
+    <p>RentHub is Embu’s trusted platform for finding quality student and staff accommodation near the University of Embu.</p>
+  </section>
+
+  <section id="contact" class="content-section">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>info@renthub.co.ke</strong></p>
+    <p>Phone: <strong>+254 712 345 678</strong></p>
+  </section>
+
+  <section id="help" class="content-section">
+    <h2>Help & Support</h2>
+    <ul>
+      <li><strong>How do I book?</strong> Click any property and contact the landlord.</li>
+      <li><strong>Want to list?</strong> Email us at info@renthub.co.ke.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 RentHub | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Redirect to login if not authenticated
+    if (!localStorage.getItem('isLoggedIn')) {
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>

@@ -7,27 +7,24 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Simple top bar -->
   <header>
-    <nav>
-      <h2>RentHub</h2>
+    <nav class="navbar">
+      <a href="login.html" class="logo">RentHub</a>
     </nav>
   </header>
 
-  <!-- Login form -->
   <section class="auth-container">
     <h2>Login</h2>
-    <input type="text" id="loginEmail" placeholder="Email"><br>
-    <input type="password" id="loginPassword" placeholder="Password"><br>
-    <button onclick="loginUser()">Login</button>
-    <p>Don't have an account? <a href="signup.html">Sign up here</a></p>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button onclick="login()">Login</button>
+    <p style="font-size:14px;color:#666;">Any email & password works</p>
   </section>
 
   <footer>
     <p>&copy; 2025 RentHub | All Rights Reserved</p>
   </footer>
 
-  <!-- ✅ Make sure this line is present -->
   <script src="script.js"></script>
 </body>
 </html>
